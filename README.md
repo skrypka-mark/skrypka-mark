@@ -1,6 +1,6 @@
 <p>
 <samp>
-  <a href="https://mark.skrypka.co">me</a> ·
+  <a href="https://skrypka.co">me</a> ·
   <a href="https://x.com/m_skrypka">x</a> ·
   <a href="https://www.linkedin.com/in/mark-skrypka/">linkedin</a> ·
   <a href="mailto:mark.skrypka@gmail.com">email</a>
