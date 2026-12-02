@@ -3,7 +3,7 @@
   <a href="https://skrypka.co">me</a> ·
   <a href="https://x.com/m_skrypka">x</a> ·
   <a href="https://www.linkedin.com/in/mark-skrypka/">linkedin</a> ·
-  <a href="mailto:mark.skrypka@gmail.com">email</a>
+  <a href="mailto:mark@skrypka.co">email</a>
 </samp>
 </p>
 
